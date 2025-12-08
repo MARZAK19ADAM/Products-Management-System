@@ -1,0 +1,41 @@
+{% extends 'base.html' %} {% block head %} {% endblock %} {% block body %}
+<header class="bg-light shadow-sm">
+  <nav class="container d-flex justify-content-center align-items-center">
+    <img src="/static/imgs/Logo.png" alt="" />
+  </nav>
+</header>
+<main
+  class="prod inp d-flex flex-column justify-content-center align-items-center gap-3 bg-white container shadow"
+>
+  <a href="products.html"><---back</a>
+  <div class="head-content">
+    <h4 class="text-center">Add Product</h4>
+  </div>
+  <form
+    action="/add.html"
+    method="post"
+    class="d-flex flex-column justify-content-center align-items-center gap-2"
+  >
+    <input
+      type="text"
+      name="name"
+      placeholder="Product Name"
+      autocomplete="off"
+    />
+    <input type="number" name="price" placeholder="Price" autocomplete="off" />
+    <input
+      type="number"
+      name="quantity"
+      placeholder="Quantity"
+      autocomplete="off"
+    />
+    <input
+      type="text"
+      name="category"
+      placeholder="Category"
+      autocomplete="off"
+    />
+    <button type="submit">Add Product</button>
+  </form>
+</main>
+{% endblock %}

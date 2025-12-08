@@ -1,0 +1,30 @@
+{% extends 'base.html' %} {% block head %} {% endblock %} {% block body %}
+<header class="bg-light shadow-sm">
+  <nav class="container d-flex justify-content-between align-items-center">
+    <img src="/static/imgs/Logo.png" alt="" />
+    <ul
+      class="d-flex justify-content-between align-items-center gap-3 head-list"
+    >
+      <li class="button">
+        <a href="register.html" class="nav-link head-item">Register</a>
+      </li>
+      <li class="button">
+        <a href="login.html" class="nav-link head-item">Login</a>
+      </li>
+    </ul>
+  </nav>
+</header>
+<main class="index container text-center">
+  <h1>Product Management System:</h1>
+  <br />
+  <p>
+    The Products Management System is a web-based application designed to
+    streamline product tracking and inventory operations. Users can authenticate
+    securely, then manage products by adding new entries, updating details,
+    removing items, and reviewing the full database. Developed using Flask,
+    SQLite, and Jinja, this project showcases core competencies in backend
+    development, data handling, and user interface design as part of the CS50
+    Final Project requirements.
+  </p>
+</main>
+{% endblock %}

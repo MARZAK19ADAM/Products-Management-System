@@ -1,0 +1,41 @@
+{% extends 'base.html' %} {% block head %} {% endblock %} {% block body %}
+<header class="bg-light shadow-sm">
+  <nav class="container d-flex justify-content-between align-items-center">
+    <img src="/static/imgs/Logo.png" alt="" />
+    <ul
+      class="d-flex justify-content-between align-items-center gap-3 head-list"
+    >
+      <li class="button">
+        <a href="register.html" class="nav-link head-item">Register</a>
+      </li>
+    </ul>
+  </nav>
+</header>
+<main
+  class="inp d-flex flex-column justify-content-center align-items-center gap-3 bg-white container shadow"
+>
+  <div class="head-content">
+    <h4 class="text-center">Welcome back</h4>
+    <p class="text-center">Enter your credentials to access the system</p>
+  </div>
+  <form
+    action="/login.html"
+    method="post"
+    class="d-flex flex-column justify-content-center align-items-center gap-2"
+  >
+    <input
+      type="text"
+      name="username"
+      placeholder="Username"
+      autocomplete="off"
+    />
+    <input
+      type="password"
+      name="password"
+      placeholder="Password"
+      autocomplete="none"
+    />
+    <button type="submit">Login</button>
+  </form>
+</main>
+{% endblock %}

@@ -1,0 +1,50 @@
+{% extends 'base.html' %} {% block head %} {% endblock %} {% block body %}
+<header class="bg-light shadow-sm">
+  <nav class="container d-flex justify-content-center align-items-center">
+    <img src="/static/imgs/Logo.png" alt="" />
+  </nav>
+</header>
+<main
+  class="prod inp d-flex flex-column justify-content-center align-items-center gap-3 bg-white container shadow"
+>
+  <a href="products.html"><---back</a>
+  <div class="head-content">
+    <h4 class="text-center">Edit Product</h4>
+  </div>
+  <form
+    action="/edit/{{ products[0] }}"
+    method="post"
+    class="d-flex flex-column justify-content-center align-items-center gap-2"
+  >
+    <input
+      type="text"
+      name="product-name"
+      placeholder="Product Name"
+      autocomplete="off"
+      value="{{products[2]}}"
+    />
+    <input
+      type="number"
+      name="price"
+      placeholder="Price"
+      autocomplete="off"
+      value="{{products[3]}}"
+    />
+    <input
+      type="number"
+      name="quantity"
+      placeholder="Quantity"
+      autocomplete="off"
+      value="{{products[4]}}"
+    />
+    <input
+      type="text"
+      name="category"
+      placeholder="Category"
+      autocomplete="off"
+      value="{{products[5]}}"
+    />
+    <button type="submit">Save Changes</button>
+  </form>
+</main>
+{% endblock %}>
